@@ -3,10 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="description"
-        content="Deformable Neural Radiance Fields creates free-viewpoint portraits (nerfies) from casually captured videos.">
-  <meta name="keywords" content="Nerfies, D-NeRF, NeRF">
+        content="CADGrasp: A two-stage algorithm for contact- and collision-aware dexterous grasping in cluttered scenes using single-view point cloud inputs.">
+  <meta name="keywords" content="CADGrasp, Dexterous Grasping, Robot Manipulation, Point Cloud, Diffusion Model, IBS">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta property="og:title" content="CADGrasp: Contact and Collision Aware Dexterous Grasping">
+  <meta property="og:description" content="Learning contact- and collision-aware general dexterous grasping in cluttered scenes.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ibsgrasp.github.io">
   <title>CADGrasp: Learning Contact and Collision Aware General Dexterous Grasping in Cluttered Scenes</title>
+  <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-PYVRSFMDRL"></script>
@@ -81,6 +86,72 @@
           <h1 class="title is-1 publication-title tex2jax_ignore">
             <span class="richpurple">CA</span><span class="mauve">D</span><span class="softcoral">Grasp</span>: Learning <span class="richpurple">C</span>ontact and <span class="richpurple">C</span>ollision <span class="richpurple">A</span>ware General <span class="mauve">D</span>exterous <span class="softcoral">Grasp</span>ing in Cluttered Scenes
           </h1>
+          
+          <div class="is-size-5 publication-authors">
+            <span class="author-block">
+              <a href="https://arxiv.org/search/cs?searchtype=author&query=Zhang,+J">Jiyao Zhang</a><sup>1</sup>,</span>
+            <span class="author-block">
+              <a href="https://arxiv.org/search/cs?searchtype=author&query=Ma,+Z">Zhiyuan Ma</a><sup>1</sup>,</span>
+            <span class="author-block">
+              <a href="https://arxiv.org/search/cs?searchtype=author&query=Wu,+T">Tianhao Wu</a><sup>1</sup>,</span>
+            <span class="author-block">
+              <a href="https://arxiv.org/search/cs?searchtype=author&query=Chen,+Z">Zeyuan Chen</a><sup>1</sup>,</span>
+            <span class="author-block">
+              <a href="https://zsdonghao.github.io/">Hao Dong</a><sup>1</sup>
+            </span>
+          </div>
+
+          <div class="is-size-5 publication-authors">
+            <span class="author-block"><sup>1</sup>Peking University</span>
+          </div>
+
+          <div class="publication-venue">
+            <span class="venue-badge">🏆 NeurIPS 2025</span>
+          </div>
+
+          <div class="column has-text-centered">
+            <div class="publication-links">
+              <!-- PDF Link. -->
+              <span class="link-block">
+                <a href="https://arxiv.org/pdf/2601.15039"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fas fa-file-pdf"></i>
+                  </span>
+                  <span>Paper</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="https://arxiv.org/abs/2601.15039"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="ai ai-arxiv"></i>
+                  </span>
+                  <span>arXiv</span>
+                </a>
+              </span>
+              <!-- Video Link. -->
+              <span class="link-block">
+                <a href="https://www.youtube.com/watch?v=--U2xl2uzuU"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fab fa-youtube"></i>
+                  </span>
+                  <span>Video</span>
+                </a>
+              </span>
+              <!-- Code Link. -->
+              <span class="link-block">
+                <a href="https://github.com/CADGrasp"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fab fa-github"></i>
+                  </span>
+                  <span>Code</span>
+                  </a>
+              </span>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -184,65 +255,120 @@ achieve single-view dexterous hand grasping in cluttered scenes.
 </section>
 
 
+<!-- Method Highlights Section -->
+<section class="section" style="background: linear-gradient(135deg, #f8f9fc 0%, #eef0f5 100%);">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered" style="margin-bottom: 40px;">Method Highlights</h2>
+    <div class="columns is-multiline">
+      <div class="column is-4">
+        <div class="highlight-card">
+          <div class="highlight-icon">🎯</div>
+          <h3 class="highlight-title">Sparse IBS Representation</h3>
+          <p>A scene-decoupled, contact- and collision-aware intermediate representation that compactly encodes geometric and contact relationships.</p>
+        </div>
+      </div>
+      <div class="column is-4">
+        <div class="highlight-card">
+          <div class="highlight-icon">🔮</div>
+          <h3 class="highlight-title">Occupancy-Diffusion Model</h3>
+          <p>Novel diffusion model with voxel-level conditional guidance for high-dimensional IBS prediction from single-view point clouds.</p>
+        </div>
+      </div>
+      <div class="column is-4">
+        <div class="highlight-card">
+          <div class="highlight-icon">⚡</div>
+          <h3 class="highlight-title">Optimization-Based Grasping</h3>
+          <p>Energy functions and ranking strategies optimized with Sparse IBS constraints for collision-free dexterous grasp poses.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
 <section class="section">
   <div class="container is-max-desktop">
 
     <!-- Main pipeline -->
     <div class="columns is-centered">
       <div class="column is-full-width">
-        <h2 class="title is-3">CADGrasp</h2>
+        <h2 class="title is-3">Pipeline Overview</h2>
+        <div class="pipeline-container">
           <image class="teaser-image" src="./static/assets/pipeline.png" mode="aspectFit|aspectFill|widthFix"/>
-          <h3> Overview of CADGrasp, a two-stage framework for dexterous grasping in cluttered scenes.
-              (I) Conditional IBS Generation: A diffusion model is trained to model the conditional probability
-              distribution \( p(\mathcal{I}|\mathcal{P}, \mathbf{T}) \). (II) Grasp Pose Optimization: We optimize the grasp poses \( \mathcal{G} \)  with predicted
-              sparse IBS \( \hat{I} \) as constraints.
-          </h3>
+        </div>
+        <div class="pipeline-description">
+          <p><strong>Overview of CADGrasp</strong>, a two-stage framework for dexterous grasping in cluttered scenes:</p>
+          <ul style="margin-top: 15px; list-style-type: none; padding-left: 0;">
+            <li style="margin-bottom: 10px; padding-left: 25px; position: relative;">
+              <span style="position: absolute; left: 0; color: #7B3FB4; font-weight: bold;">I.</span>
+              <strong>Conditional IBS Generation:</strong> A diffusion model is trained to model the conditional probability distribution \( p(\mathcal{I}|\mathcal{P}, \mathbf{T}) \).
+            </li>
+            <li style="padding-left: 25px; position: relative;">
+              <span style="position: absolute; left: 0; color: #BA5E86; font-weight: bold;">II.</span>
+              <strong>Grasp Pose Optimization:</strong> We optimize the grasp poses \( \mathcal{G} \) with predicted sparse IBS \( \hat{I} \) as constraints.
+            </li>
+          </ul>
+        </div>
       </div>
     </div>
     <!--/ Main pipeline -->
 
     <br/>
     
-    <h2 class="title is-3">Predicted IBS viusalization</h2>
-    <h3>viusalize predicted IBS for scene
-      <div class="select is-small">
+    <h2 class="title is-3">Predicted IBS Visualization</h2>
+    <p class="subtitle" style="margin-top: 20px; margin-bottom: 25px;">Interactive visualization of predicted Sparse IBS and optimization trajectory. Select a scene to explore.</p>
+    <h3 style="margin-bottom: 20px; display: flex; align-items: center;">Select Scene: 
+      <div class="select is-normal" style="margin-left: 10px;">
         <select id="scene-id" onchange="updatePredictedIBS()">
-        <option value="0">0</option>
-        <option value="1">1</option>
-        <option value="2">2</option>
-        <option value="3">3</option>
-        <option value="4">4</option>
-        <option value="5">5</option>
-        <option value="6">6</option>
-        <option value="7">7</option>
-        <option value="8">8</option>
-        <option value="9">9</option>
-        <option value="10">10</option>
-        <option value="11">11</option>
-        <option value="12">12</option>
-        <option value="13">13</option>
-        <option value="14">14</option>
+        <option value="0">Scene 0</option>
+        <option value="1">Scene 1</option>
+        <option value="2">Scene 2</option>
+        <option value="3">Scene 3</option>
+        <option value="4">Scene 4</option>
+        <option value="5">Scene 5</option>
+        <option value="6">Scene 6</option>
+        <option value="7">Scene 7</option>
+        <option value="8">Scene 8</option>
+        <option value="9">Scene 9</option>
+        <option value="10">Scene 10</option>
+        <option value="11">Scene 11</option>
+        <option value="12">Scene 12</option>
+        <option value="13">Scene 13</option>
+        <option value="14">Scene 14</option>
         </select>
       </div>
     </h3>
-    <!-- predicted IBS viusalization -->
+    <!-- predicted IBS visualization -->
     <div class="columns is-centered two-html">
       <div class="column is-full-width">
         <iframe id="predicted-ibs" src="./static/assets/pose_and_traj/pose_0.html" width="100%" height="800" frameborder="0"></iframe>
-        <p style="text-align:center;">
-          Predicted IBS
+        <p style="text-align:center; margin-top: 15px; font-weight: 600; color: #7B3FB4;">
+          🎯 Predicted Sparse IBS
         </p>
       </div>
       <div class="column is-full-width">
         <iframe id="optimization" src="./static/assets/pose_and_traj/traj_0.html" width="100%" height="800" frameborder="0"></iframe>
-        <p style="text-align:center;">
-          optimization progress
+        <p style="text-align:center; margin-top: 15px; font-weight: 600; color: #BA5E86;">
+          ⚙️ Optimization Progress
         </p>
         </div>
     </div>
-    <!--/ predicted IBS viusalization -->
+    <!--/ predicted IBS visualization -->
 
 
+  </div>
+</section>
+
+
+<section class="section" id="BibTeX">
+  <div class="container is-max-desktop content">
+    <h2 class="title">BibTeX</h2>
+    <pre><code>@inproceedings{zhang2025cadgrasp,
+  title={CADGrasp: Learning Contact and Collision Aware General Dexterous Grasping in Cluttered Scenes},
+  author={Zhang, Jiyao and Ma, Zhiyuan and Wu, Tianhao and Chen, Zeyuan and Dong, Hao},
+  booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+  year={2025}
+}</code></pre>
   </div>
 </section>
 
@@ -250,15 +376,24 @@ achieve single-view dexterous hand grasping in cluttered scenes.
 <footer class="footer">
   <div class="container">
     <div class="content has-text-centered">
-      <a class="icon-link" href="https://github.com/CADGrasp" class="external-link" disabled>
+      <a class="icon-link" href="https://github.com/CADGrasp">
         <i class="fab fa-github"></i>
+      </a>
+      <a class="icon-link" href="https://arxiv.org/abs/2601.15039">
+        <i class="ai ai-arxiv"></i>
+      </a>
+      <a class="icon-link" href="https://www.youtube.com/watch?v=--U2xl2uzuU">
+        <i class="fab fa-youtube"></i>
       </a>
     </div>
     <div class="columns is-centered">
       <div class="column is-8">
-        <div class="content">
+        <div class="content has-text-centered">
           <p>
-            Website template borrowed from <a href="https://github.com/nerfies/nerfies.github.io">NeRFies</a> and <a href="https://peract.github.io/">PerAct</a>. 
+            If you find this work useful, please consider citing our paper.
+          </p>
+          <p>
+            Website template borrowed from <a href="https://github.com/nerfies/nerfies.github.io">NeRFies</a> and <a href="https://peract.github.io/">PerAct</a>.
           </p>
         </div>
       </div>
